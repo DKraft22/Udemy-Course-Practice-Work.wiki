@@ -26,6 +26,37 @@ I bought a sandwich and soda for lunch and wanted to know if I was charged appro
 
 **4.50 + 1.50 =**
 
-Once we enter hit enter, we will get the number 6
+Once we enter hit enter, we will get the number 6. This tells us that we should have paid $6, not $6.50. 
 
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+(As a side note, if you notice in the screen that the answer does not any 0's, this is normal. This is true for the History section as well; 4.50 + 1.50 will appear as 4.5 + 1.5 =)
+
+
+### Example two
+Continuing from the previous example, now we know that we were overcharged, we want to know how much. We subtract what we were charged by how much we were charged. It would look like this
+
+**6.5 - 6 =**
+
+We get .5, indicating we overpaid by 50 cents.
+
+
+### Example three
+Say we have 10 people coming over to a barbeque. We want to make sure that we have enough to drink. We settle on 12 packs of soda and want to have 2 cans per person. This would be a multistep calculation. To find how many cans we need, we would multiply 2 cans per person by 10 people. We'd enter it as
+
+**2 X 10 =**
+
+We would get 20, meaning we need 20 cans for our 10 people. To figure out how many 12packs we need, we would divide 20 by 12. Since 20 is already on our screen, we can put in 
+
+** / 12 =**
+
+Which gets us 1.6 repeating. We round up and say we need two cases. Alternatively, we can reenter the numbers we know
+
+**20 / 12 =**
+
+and we'll get the same answer of 1.6 repeating.
+
+### Example four squaring, square root
+Squaring
+We have 12 12 packs of soda and want to know how many cans we have. We hit 12 then the square button. Without hitting enter, 144 will appear.
+
+Square Root
+Say we know that 64 is a perfect square and can't remember of what number. By putting in 64 then the square root key, the app will automatically show 8

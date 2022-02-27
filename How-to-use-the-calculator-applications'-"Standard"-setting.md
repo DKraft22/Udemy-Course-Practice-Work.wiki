@@ -1,5 +1,5 @@
 ## Summary
-The basic functions of a calculator application are to add, subtract, multiply and divide numbers. There is greater functionality, depending on the needs of the user. This page focuses on the "Standard" setting of the calculator.
+The basic function of a calculator application is to add, subtract, multiply and divide numbers. There is greater functionality, depending on the needs of the user. This page focuses on the "Standard" setting of the calculator.
 
 ## Detailed Overview
 ### Layout of the calculator

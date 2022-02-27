@@ -1,5 +1,5 @@
 ## Summary
-The calculator apps' basic functions are to add, subtract, multiply and divide numbers. There is greater functionality, depending on the needs of the user.
+The calculator apps' basic functions are to add, subtract, multiply and divide numbers. There is greater functionality, depending on the needs of the user. This page focuses on the "Standard" setting of the calculator.
 
 ## Detailed Overview
 ### Layout of the calculator
